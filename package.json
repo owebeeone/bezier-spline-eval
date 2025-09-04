@@ -1,0 +1,54 @@
+{
+  "name": "bezier-spline-eval",
+  "private": false,
+  "version": "0.1.0",
+  "description": "A lightweight, high-performance TypeScript library for evaluating cubic and quadratic Bézier splines, finding their extents, and calculating inflection points.",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/bezier-spline-eval.umd.cjs",
+  "module": "./dist/bezier-spline-eval.js",
+  "exports": {
+    ".": {
+      "import": "./dist/bezier-spline-eval.js",
+      "require": "./dist/bezier-spline-eval.umd.cjs"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "gl-matrix": "^3.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "typescript": "^5.2.2",
+    "vite": "^6.3.5",
+    "vite-plugin-dts": "^4.5.4",
+    "vitest": "^3.2.4"
+  },
+  "keywords": [
+    "bezier",
+    "spline",
+    "cubic",
+    "quadratic",
+    "math",
+    "geometry",
+    "extents",
+    "bounding-box",
+    "typescript"
+  ],
+  "author": "Gianni Mariani",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/owebeeone/bezier-spline-eval.git"
+  },
+  "homepage": "https://github.com/owebeeone/bezier-spline-eval#readme"
+}
